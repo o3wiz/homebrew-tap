@@ -1,9 +1,9 @@
 cask "nox" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.7.3"
-  sha256 arm:   "ccf6d2f438fba23d554f653a5ce6acb5d5d0260bfbd883c0386b3a97881de5ca",
-         intel: "46d98884af54a8b77c1e472193744e3d8505ea3fbebee5e0b9cbee35acfccd6a"
+  version "0.8.0"
+  sha256 arm:   "04e0e631f6e24ee063e1caa2f84e85a8609c7b200c0706f51ca817819c4969dd",
+         intel: "764a289e91187f33a520825b506d1f1783e28f1b2231a51fda49a83fb798831b"
 
   url "https://github.com/o3wiz/nox/releases/download/v#{version}/Nox-#{version}-#{arch}.dmg"
   name "Nox"
